@@ -1,0 +1,27 @@
+<%- include("partials/header") %>
+<%- include("partials/navbar") %>
+
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card card-shadow p-4 text-center">
+        <h5 class="text-muted">Wallet Balance</h5>
+        <h1 class="my-3">₹ <span id="balance">0</span></h1>
+
+        <div class="mt-3">
+          <input
+            type="number"
+            id="amount"
+            class="form-control mb-2"
+            placeholder="Add amount"
+          />
+          <button class="btn btn-primary w-100" onclick="addMoney()">
+            Add Money
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include("partials/footer") %>

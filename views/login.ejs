@@ -1,0 +1,34 @@
+<%- include("partials/header") %>
+
+<%- include("partials/header") %>
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+  <div class="card card-shadow p-4" style="width: 380px;">
+    <h3 class="text-center mb-3">Welcome Back</h3>
+    <p class="text-center text-muted mb-4">Login to your wallet</p>
+
+    <form id="loginForm">
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" required />
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" id="password" required />
+      </div>
+
+      <button class="btn btn-primary w-100">Login</button>
+    </form>
+
+    <div class="text-center mt-3">
+      <small>
+        Don’t have an account?
+        <a href="/register">Register</a>
+      </small>
+    </div>
+  </div>
+</div>
+
+
+<%- include("partials/footer") %>
